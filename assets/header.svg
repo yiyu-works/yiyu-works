@@ -1,20 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
-  <title id="title">Yiyu Works</title>
-  <desc id="desc">An ivory and forest green banner with three abstract workflow cards. Small tools. Thoughtful workflows.</desc>
-  <rect width="1200" height="350" rx="20" fill="#f4f2eb"/>
-  <path d="M48 48H1152" stroke="#deded2"/>
-  <text x="56" y="81" fill="#53675d" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">TOOLS / SKILLS / WORKFLOWS</text>
-  <text x="52" y="180" fill="#183d30" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-4">Yiyu Works</text>
-  <text x="56" y="230" fill="#53675d" font-family="Arial, Helvetica, sans-serif" font-size="23">Small tools. Thoughtful workflows.</text>
-  <path d="M56 276H114" stroke="#183d30" stroke-width="3"/>
-  <text x="129" y="281" fill="#53675d" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">CRAFTED WITH INTENT</text>
-  <g transform="translate(790 89)">
-    <rect x="-26" y="41" width="161" height="177" rx="15" fill="#dce4d7" transform="rotate(-11 54 128)"/>
-    <rect x="144" y="-2" width="160" height="178" rx="15" fill="#e4e1cb" transform="rotate(9 224 87)"/>
-    <rect x="58" y="21" width="171" height="194" rx="15" fill="#183d30"/>
-    <circle cx="88" cy="51" r="5" fill="#c4d8a6"/>
-    <path d="M88 86H196M88 102H160" stroke="#f4f2eb" stroke-width="5" stroke-linecap="round"/>
-    <rect x="87" y="130" width="112" height="55" rx="8" fill="#315746"/>
-    <path d="M105 157L121 171L146 145M157 160H182" fill="none" stroke="#c4d8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <pattern id="paperGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18181B" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topWarmGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FCFBF7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="#FCFBF7"/>
+    <rect width="1200" height="320" fill="url(#topWarmGlow)"/>
+    <rect width="1200" height="320" fill="url(#paperGrid)"/>
+
+    <!-- Left Editorial Content -->
+    <g transform="translate(68, 66)">
+      <!-- Brand Eyebrow Pill -->
+      <rect x="0" y="0" width="234" height="32" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.5"/>
+      <circle cx="20" cy="16" r="5" fill="#F59E0B"/>
+      <text x="34" y="20.5" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.2">YIYU® · 一鱼独立产品</text>
+
+      <!-- Bold Hero Headline -->
+      <text x="0" y="106" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6">Ideas into products.</text>
+
+      <!-- Highlighted Chinese Subhead -->
+      <rect x="0" y="138" width="142" height="14" rx="3" fill="#FDE68A"/>
+      <text x="0" y="148" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="22" font-weight="700">想法变成产品</text>
+      <text x="156" y="148" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="20" font-weight="500">· 交互式实战手册 × 开源 Agent Skills × AI 工具</text>
+
+      <!-- Quick Domain Pills -->
+      <g transform="translate(0, 174)">
+        <rect x="0" y="0" width="154" height="30" rx="8" fill="#18181B"/>
+        <text x="77" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">yiyuworks.com</text>
+
+        <rect x="166" y="0" width="176" height="30" rx="8" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.3"/>
+        <text x="254" y="19.5" text-anchor="middle" fill="#18181B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">ui.yiyuworks.com</text>
+
+        <rect x="354" y="0" width="194" height="30" rx="8" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.3"/>
+        <text x="451" y="19.5" text-anchor="middle" fill="#18181B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">book.yiyuworks.com</text>
+      </g>
+    </g>
+
+    <!-- Right Signature Round-Glasses Yiyu Mascot -->
+    <g transform="translate(835, 58)">
+      <!-- Soft warm halo -->
+      <ellipse cx="164" cy="118" rx="124" ry="72" fill="#FDE68A" fill-opacity="0.52"/>
+
+      <!-- Bubbles -->
+      <circle cx="272" cy="54" r="9" fill="#FFFFFF" stroke="#18181B" stroke-width="3.2"/>
+      <circle cx="294" cy="28" r="6" fill="#F59E0B" stroke="#18181B" stroke-width="2.6"/>
+      <circle cx="256" cy="26" r="4.5" fill="#FDE68A" stroke="#18181B" stroke-width="2.4"/>
+
+      <!-- Fish Body -->
+      <path d="M84 118L30 74C36 102 36 134 30 162L84 118Z" fill="#F59E0B" stroke="#18181B" stroke-width="5.5" stroke-linejoin="round"/>
+      <path d="M148 56L176 24L202 54" fill="#FDE68A" stroke="#18181B" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M84 118C112 62 168 42 224 62C248 71 266 88 278 118C266 148 248 165 224 174C168 194 112 174 84 118Z" fill="#FFFFFF" stroke="#18181B" stroke-width="5.5" stroke-linejoin="round"/>
+
+      <!-- Gill accents -->
+      <path d="M184 92C175 108 175 128 184 144" stroke="#18181B" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M154 106C149 114 149 122 154 130" stroke="#A1A1AA" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Round Geek Glasses & Smile -->
+      <circle cx="226" cy="105" r="18" fill="#FFFBEB" stroke="#18181B" stroke-width="4.6"/>
+      <circle cx="229" cy="105" r="6" fill="#18181B"/>
+      <circle cx="231.5" cy="102" r="2" fill="#FFFFFF"/>
+      <line x1="244" y1="103" x2="260" y2="98" stroke="#18181B" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M229 137C238 142 249 140 256 133" stroke="#18181B" stroke-width="4.6" stroke-linecap="round"/>
+    </g>
   </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="1196" height="316" rx="26" stroke="#18181B" stroke-opacity="0.14" stroke-width="2"/>
 </svg>
