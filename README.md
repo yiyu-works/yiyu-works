@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://yiyuworks.com">
-    <img src="./assets/header.svg" alt="一鱼 · YIYU® — Ideas into products." width="100%" />
+    <img src="./assets/header.svg" alt="一鱼 · YIYU® — Build better products." width="100%" />
   </a>
 </p>
 
@@ -51,5 +51,5 @@ npx skills add yiyu-works/skills
 ---
 
 <p align="center">
-  <sub>© 一鱼 · YIYU® — Ideas into products. · <a href="https://yiyuworks.com">yiyuworks.com</a> · <a href="mailto:frankrealm@qq.com">frankrealm@qq.com</a></sub>
+  <sub>© 一鱼 · YIYU® — Build better products. · <a href="https://yiyuworks.com">yiyuworks.com</a> · <a href="mailto:frankrealm@qq.com">frankrealm@qq.com</a></sub>
 </p>

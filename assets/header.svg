@@ -25,11 +25,11 @@
       <text x="34" y="20.5" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.2">YIYU® · 一鱼独立产品</text>
 
       <!-- Bold Hero Headline -->
-      <text x="0" y="106" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6">Ideas into products.</text>
+      <text x="0" y="106" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6">Build better products.</text>
 
       <!-- Highlighted Chinese Subhead -->
       <rect x="0" y="138" width="142" height="14" rx="3" fill="#FDE68A"/>
-      <text x="0" y="148" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="22" font-weight="700">想法变成产品</text>
+      <text x="0" y="148" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="22" font-weight="700">做更好的产品</text>
       <text x="156" y="148" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="20" font-weight="500">· 交互式实战手册 × 开源 Agent Skills × AI 工具</text>
 
       <!-- Quick Domain Pills -->
